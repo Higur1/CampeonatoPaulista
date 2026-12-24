@@ -1,3 +1,4 @@
+/*PROCEDURE gerar novo campeonato*/
 CREATE PROCEDURE sp_gerar_novo_campeonato
 AS
 	DELETE Datas

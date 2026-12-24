@@ -33,4 +33,3 @@ AS BEGIN
 	RETURN
 END
 
-/*PROCEDURE gerar novo campeonato*/

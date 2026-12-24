@@ -1,3 +1,4 @@
+/*PROCEDURE que gera a pontuacao para a classificacao com base nos jogos*/
 CREATE PROCEDURE sp_gerar_pontuacao(@id int)
 AS
 	DECLARE @golsA int,
